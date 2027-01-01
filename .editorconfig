@@ -1,0 +1,12 @@
+# エディタ共通の設定 (VSCode / Visual Studio / 他エディタ共通)
+# 文字化け防止のため、文字コードは UTF-8 (BOMなし)、改行は LF にそろえる
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.md]
+trim_trailing_whitespace = false
+
